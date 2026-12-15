@@ -1,0 +1,7 @@
+id,cvss,epss,kev,exposition,criticite,actif
+LAB-01,9.8,0.03,non,isole,standard,archive
+LAB-02,7.5,0.72,non,accessible,critique,portail
+LAB-03,6.5,0.12,oui,accessible,standard,service
+LAB-04,5.3,0.04,non,isole,standard,imprimante
+LAB-05,8.1,0.23,non,accessible,standard,intranet
+LAB-06,4.3,0.01,oui,isole,critique,automate

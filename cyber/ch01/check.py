@@ -22,7 +22,7 @@ def rows(name, headers):
         r=csv.DictReader(f)
         if not set(headers).issubset(r.fieldnames or []): raise ValueError("colonnes")
         data=list(r)
-        if any(None in x for x in data): raise ValueError("colonnes supplémentaires")
+        if any(None in x or any(v is None for v in x.values()) for x in data): raise ValueError("ligne CSV incomplète ou colonnes supplémentaires")
         return data
 def lynis_ids():
     return set(re.findall(r"^(?:warning|suggestion)\[\]=([^|\r\n]+)",read("lynis-report.dat"),re.M))
